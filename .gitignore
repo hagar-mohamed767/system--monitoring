@@ -1,0 +1,4 @@
+*.retry
+.terraform/
+__pycache__/
+*.pyc
